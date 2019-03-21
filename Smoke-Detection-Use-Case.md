@@ -1,4 +1,4 @@
-## Title: Smoke Trigger
+## Title: Smoke Detection
 (active verb phrase, states main goal)
 
 ## Description 
