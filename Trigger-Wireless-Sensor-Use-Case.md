@@ -27,6 +27,6 @@
 ## Steps of Execution (Requirements)
 
 ## A use case diagram
-(following the UML Standard for expressing use cases.)
+![](https://github.com/Thomas-Ertl/SmartHome/blob/master/UseCaseDiagrams/example.png)(following the UML Standard for expressing use cases.)
 
 ## Dependent Use Cases
