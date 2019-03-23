@@ -1,32 +1,48 @@
-## Title: Smoke Detection
-(active verb phrase, states main goal)
+## Title
+Detect Smoke and Push Notification
 
 ## Description 
-(This may be several paragraphs. Context is important. You are describing the use case in some detail, and since many of the use cases will involve users changing parameters on data visualizations, you should be exceedingly clear about this type of thing.)
+Children and grandparents' safety is one of the first concerns of a smart home system. There are smoke sensors with Zephyr installed in every room of the house, protecting security of families. The sensor in kitchen can be deactivate manually for cooking. When smoke detected, the fire alarm will ring and all family members who have a smartphone will get a notification with detailed information such as the location of the smoke and room temperature.
 
 ## Triggers 
-(What prompts the use case to start?)
+The use case starts when any smoke sensor have detected the smoke.
 
 ## Actors 
-(Who is involved?)
+Parents, grandparents.
 
 ## Preconditions 
-(This includes things like “data loaded”. Or, project is flagged as “of interest”; etc.)
+- Zephyr is installed.
+- Sensors have already connected to the cloud.
+- Sensors are activated and working.
+- Family members have installed the smart home application in their smartphones.
 
 ## Main Success Scenario (Goals)
-(What does it look like when the user’s work is successful in the system?)
+1. Smoke sensors installed Zephyr.
+2. Smoke in the house trigger one or more detectors.
+3. Fire alarm in the house rings.
+4. All the registered users get notified by smartphone app.
+5. Users check the actual situation and decide if call 911 or not.
 
 ## Alternate Success Scenarios 
-(For a data analysis and “data playing” focused project like this one, there could be several different success scenarios for each use case. “Sees visualization” is not a success scenario. “Compares four different projects on “indicator X” and saves “project trackers” for each one could be a success scenario.)
+1. Same as Step 1 to Step 4 in main success scenario.
+2. If the smart home system haven't received response in a specific time, then call 911 automatically.
 
 ## Failed End Condition 
-(“crashes” is not a failed end condition. “User is unable to discern the difference between two projects because they are similar on the available indicators” might be).
+- User artificially deactivate the smoke detector, smoke and fire can't be detected and reported.
+- Kids physically break sensors by accident.
+- Poor network condition.
 
 ## Extensions
+- If a sensor can't connect to the cloud for a long time, the cloud will push a notification to users through app.
 
 ## Steps of Execution (Requirements)
+1. Homeowner install sensors in rooms.
+2. Register sensors in smartphone app.
+3. Activate.
+4. When smoke detected, check the house and send response to system (call 911 or not).
 
 ## A use case diagram
-(following the UML Standard for expressing use cases.)
+![](https://github.com/Thomas-Ertl/SmartHome/blob/yong/UseCaseDiagrams/smoke%20use%20case.png)
 
 ## Dependent Use Cases
+
