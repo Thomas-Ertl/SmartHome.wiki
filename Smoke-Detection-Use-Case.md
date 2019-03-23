@@ -1,3 +1,4 @@
+This use case is done by Yongyu Deng, CS4320 Group 12.
 ## Title
 Detect Smoke and Push Notification
 
@@ -45,4 +46,3 @@ Parents, grandparents.
 ![](https://github.com/Thomas-Ertl/SmartHome/blob/yong/UseCaseDiagrams/smoke%20use%20case.png)
 
 ## Dependent Use Cases
-
