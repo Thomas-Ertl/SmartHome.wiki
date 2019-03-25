@@ -40,6 +40,6 @@ If a sensor can't connect to the cloud for a long time, the cloud will push a no
 4. When the intruder is detected, the wireless access sensors will push notification to users.
 
 ## A use case diagram
-![](https://github.com/Thomas-Ertl/SmartHome/blob/master/UseCaseDiagrams/AccessDetectionUC.png)
+![](https://github.com/Thomas-Ertl/SmartHome/blob/Wenbin/UseCaseDiagrams/AccessDetectionUC.png)
 
 ## Dependent Use Cases
