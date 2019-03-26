@@ -38,6 +38,6 @@ If a sensor can't connect to the cloud for a long time, the cloud will push a no
 3. When programmed trigger occurs, the thermostat will change temperature accordingly.
 
 ## A use case diagram
-![Temp Control Use Case Diagram](https://github.com/Thomas-Ertl/SmartHome/blob/master/UseCaseDiagrams/TempControlUseCaseDiagram)
+![](https://github.com/Thomas-Ertl/SmartHome/blob/master/UseCaseDiagrams/TempControlUseCaseDiagram.png?raw=true)
 
 ## Dependent Use Cases
