@@ -40,4 +40,4 @@ If a sensor can't connect to the cloud for a long time, the cloud will push a no
 ## A use case diagram
 ![](https://github.com/Thomas-Ertl/SmartHome/blob/master/UseCaseDiagrams/TempControlUseCaseDiagram.png?raw=true)
 
-## Dependent Use Cases
+In this diagram the homeowner is given the most control over the thermostat. They are able to set the system time and day, configure the system settings, configure a temporary or indefinite change to the settings, and configure the fan setting. The children and grandparents can configure the system settings as well, typically in their specific zone (bedrooms). Once settings are configured, the settings are pushed to the furnace or air conditioner to heat or cool the zones of the home. The wireless sensors will update the thermostat to act on the configured settings from the users of the thermostat.
