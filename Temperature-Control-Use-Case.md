@@ -1,33 +1,41 @@
 
-# Each use case should contain the following elements:
+This use case is done by Thomas Ertl.
 
 ## Title 
-(active verb phrase, states main goal)
+Smart Home Temperature Control
 
 ## Description 
-(This may be several paragraphs. Context is important. You are describing the use case in some detail, and since many of the use cases will involve users changing parameters on data visualizations, you should be exceedingly clear about this type of thing.)
+Wireless temperature sensors using Zephyr will report temperature of its zone to the main thermostat and/or the user's devices. These sensors can be programmable to act on changes in temperature, time of day, or different zones of the home. It can then give notifications to the users or main thermostat. These sensors can give more accurate zonal temperature readings throughout the home which can lead to more efficient heating/cooling and give the user higher control over their ideal home temperature.  
 
 ## Triggers 
-(What prompts the use case to start?)
+Wireless temperature sensors detects ambient temperature of the zone it's in.
 
 ## Actors 
-(Who is involved?)
+Wireless temperature sensor, homeowner, grandparents and children
 
 ## Preconditions 
-(This includes things like “data loaded”. Or, project is flagged as “of interest”; etc.)
+* Zephyr is installed.
+* Sensors are active and operable via wireless connection.
+* Sensors accurately detect ambient temperature.
+* Family has installed and setup the smart thermostat.
 
 ## Main Success Scenario (Goals)
-(What does it look like when the user’s work is successful in the system?)
+Wireless temperature sensor accurately depicts ambient temperature and reports back to the main thermostat and/or other user's devices. The user can program the smart thermostat to change temperature based on zone or time of day.
 
 ## Alternate Success Scenarios 
-(For a data analysis and “data playing” focused project like this one, there could be several different success scenarios for each use case. “Sees visualization” is not a success scenario. “Compares four different projects on “indicator X” and saves “project trackers” for each one could be a success scenario.)
+User can setup smart thermostat through the app.
 
 ## Failed End Condition 
-(“crashes” is not a failed end condition. “User is unable to discern the difference between two projects because they are similar on the available indicators” might be).
+* Poor wireless connection fails to report temperature to the thermostat. 
+* Sensors fail to report temperature accurately.
 
 ## Extensions
+If a sensor can't connect to the cloud for a long time, the cloud will push a notification to users through app.
 
 ## Steps of Execution (Requirements)
+1. Homeowner installs smart thermostat and wireless temperature sensors with Zephyr installed.
+2. Users can set temperature based on different zones and/or by time of day. 
+3. When programmed trigger occurs, the thermostat will change temperature accordingly.
 
 ## A use case diagram
 (following the UML Standard for expressing use cases.)
